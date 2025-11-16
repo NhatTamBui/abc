@@ -1,0 +1,55 @@
+<app-page-header
+  [title]="titleShow"
+  [currentPage]="currentPage">
+</app-page-header>
+<div class="col-lg-12 grid-margin stretch-card">
+  <div class="card">
+    <div class="card-body">
+      <table class="table table-hover" aria-label="toeic master">
+        <thead>
+        <tr>
+          <th>Part</th>
+          <th>Audio</th>
+          <th>Number Question</th>
+          <th>#</th>
+        </tr>
+        </thead>
+        <tbody>
+          @for (item of listPart; track item; let i = $index; ) {
+            <tr>
+              <td>{{ item.partName }}</td>
+              <td>
+                @if (i < 4) {
+                  <app-audio-player [audioSource]="item.partAudio" [partName]="item.partName"></app-audio-player>
+                } @else {
+                  <label class="badge badge-info">No audio</label>
+                }
+              </td>
+              <td class="align-middle">{{ item.numberOfQuestion }}</td>
+              <td class="template-demo">
+                <button class="btn btn-danger btn-sm" tooltip="View details" (click)="seeDetail(item)">
+                  <i class="mdi mdi-eye"></i>
+                </button>
+                @if (i < 4) {
+                  <button class="btn btn-gradient-warning btn-sm" tooltip="Edit information"
+                          (click)="openFormEdit(item)">
+                    <i class="mdi mdi-pencil"></i>
+                  </button>
+                }
+                <button type="button" class="btn btn-gradient-success btn-sm" tooltip="Import from Excel"
+                        (click)="importExel(item, i)">
+                  <i class="mdi mdi-upload"></i></button>
+                <input type="file" #fileInput style="display: none" (change)="onFileChange($event, item)">
+
+                <button class="btn btn-gradient-danger btn-sm d-none" tooltip="Delete all questions in the section"
+                        (click)="deletePart(item)">
+                  <i class="mdi mdi-delete"></i>
+                </button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

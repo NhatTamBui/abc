@@ -1,0 +1,154 @@
+{
+  "PAGE_NOT_FOUND": "Page Not Found",
+  "BACK_TO_HOME": "Back To Home",
+  "COPY_RIGHT": "Copyright",
+  "RIGHT_RESERVED": "All Right Reserved!",
+  "IN_PROGRESS": "Đang xử lý",
+  "TRANSCRIBED": "Thành công",
+  "DONE": "Thành công",
+  "FAILED": "Thất bại",
+  "EMAIL": {
+    "UPDATE_EMAIL_CONFIG_SUCCESS": "Cập nhật tài khoản email thành công!",
+    "ADD_EMAIL_CONFIG_SUCCESS": "Thêm Email Config thành công!",
+    "EMAIL_CONFIG_NOT_FOUND": "Không tìm thấy Email!",
+    "UPDATE_EMAIL_CONFIG_STATUS_SUCCESS": "Cập nhật Email Config thành công!",
+    "DELETE_EMAIL_CONFIG_SUCCESS": "Xóa Email Config thành công!",
+    "UPDATE_EMAIL_TEMPLATE_SUCCESS": "Cập nhật Template Email thành công!",
+    "ADD_EMAIL_TEMPLATE_SUCCESS": "Thêm Template Email thành công!",
+    "DELETE_EMAIL_TEMPLATE_SUCCESS": "Xóa Template Email thành công!"
+  },
+  "KOMMUNICATE": {
+    "UPDATE_KOMMUNICATE_BOT_STATUS_SUCCESS": "Cập nhật Bot thành công!",
+    "KOMMUNICATE_BOT_NOT_FOUND": "Không tìm thấy Bot Kommunicate1! ",
+    "ADD_KOMMUNICATE_BOT_SUCCESS": "Thêm Bot Kommunicate thành công!",
+    "DELETE_KOMMUNICATE_BOT_SUCCESS": "Xoá Kommunicate thành công!",
+    "UPDATE_KOMMUNICATE_BOT_SUCCESS": "Cập nhật Bot Kommunicate thành công!",
+    "UPDATE_KOMMUNICATE_ACCOUNT_SUCCESS": "Cập nhật tài khoản Kommunicate thành công! ",
+    "ADD_KOMMUNICATE_ACCOUNT_SUCCESS": "Thêm tài khoản Kommunicate thành công!",
+    "DELETE_KOMMUNICATE_ACCOUNT_SUCCESS": "Xóa tài khoản Kommunicate thành công!"
+  },
+  "FIREBASE": {
+    "ADD_CONFIG_FIREBASE_SUCCESS": "Thêm Firebase thành công!",
+    "ADD_CONFIG_FIREBASE_EXIST": "Firebase đã tồn tại!",
+    "ADD_CONFIG_FIREBASE_FAILED": "Thêm Firebase thất bại!",
+    "REMOVE_CONFIG_FIREBASE_SUCCESS": "Xóa Firebase thành công!",
+    "UPDATE_CONFIG_FIREBASE_SUCCESS": "Cập nhật Firebase thành công!"
+  },
+  "REVAI": {
+    "UPDATE_REV_AI_ACCOUNT_SUCCESS": "Cập nhật tài khoản Rev-AI thành công!",
+    "ADD_REV_AI_ACCOUNT_SUCCESS": "Thêm tài khoản Rev-AI thành công!",
+    "ACCOUNT_NOT_FOUND": "Tài khoản không tồn tại!",
+    "DELETE_ACCOUNT_SUCCESS": "Xóa tài khoản thành công!",
+    "ADD_CONFIG_REV_AI_SUCCESS": "Thêm Config Rev-AI thành công!",
+    "UPDATE_STATUS_REV_AI_SUCCESS": "Cập nhật Status thành công!",
+    "UPDATE_CONFIG_REV_AI_SUCCESS": "Cập nhật Config Rev-AI thành công!",
+    "DELETE_CONFIG_REV_AI_SUCCESS": "Xóa Config Rev-AI thành công!"
+  },
+  "SLIDER": {
+    "ADD_SLIDER_SUCCESS": "Thêm Slider thành công!",
+    "DELETE_SLIDER_FAIL": "Xóa Slider thất bại!",
+    "DELETE_SLIDER_SUCCESS": "Xóa Slider thành công!",
+    "UPDATE_SLIDER_POSITION_SUCCESS": "Cập nhật vị trí thành công!",
+    "UPDATE_SLIDER_SUCCESS": "Cập nhật Slider thành công!"
+  },
+  "TINY": {
+    "UPDATE_TINY_ACCOUNT_SUCCESS": "Cập nhật tài khoản Tiny thành công!",
+    "CREATE_TINY_ACCOUNT_SUCCESS": "Tạo tài khoản Tiny thành công!",
+    "DELETE_TINY_ACCOUNT_SUCCESS": "Xóa tài khoản Tiny thành công!",
+    "ADD_TINY_CONFIG_SUCCESS": "Thêm Tiny Config thành công!",
+    "UPDATE_TINY_CONFIG_SUCCESS": "Cập nhật Tiny Config thành công!",
+    "UPDATE_TINY_CONFIG_STATUS_SUCCESS": "Cập nhật trạng thái Tiny Config thành công!",
+    "DELETE_TINY_CONFIG_SUCCESS": "Xóa Tiny Config thành công!",
+    "DUPLICATE_KEY": "Key đã tồn tại!"
+  },
+  "CRAWL": {
+    "UPDATE_CONFIG_SUCCESS": "Cập nhật Config thành công!",
+    "ADD_CONFIG_SUCCESS": "Thêm Config thành công!",
+    "REMOVE_CONFIG_SUCCESS": "Xóa Config thành công!",
+    "URL_CRAWL_NOT_MATCH": "URL không trùng khớp với URL của Study4!",
+    "CRAWL_CONFIG_NOT_FOUND": "Chưa thiết lập email !",
+    "PART_NOT_MATCH": "Vui lòng chọn tài khoản khác hoặc xem lại đường dẫn!",
+    "CRAWL_SUCCESS": "Crawl thành công!",
+    "CRAWL_IN_PROGRESS": "Đang xử lý!"
+  },
+  "TOPIC": {
+    "CREATE_TOPIC_SUCCESS": "Tạo Topic thành công!",
+    "DELETE_TOPIC_SUCCESS": "Xóa Topic thành công!",
+    "GET_ALL_TOPIC_SUCCESS": "Đã lấy danh sách Topic thành công!"
+  },
+  "EXAM": {
+    "EXAM_NOT_FOUND": "Không tìm thấy đề thi!",
+    "GET_ALL_EXAM_SUCCESS": "Đã lấy danh sách đề thi thành công!",
+    "CREATE_EXAM_SUCCESS": "Tạo đề thi thành công!",
+    "UPDATE_EXAM_SUCCESS": "Cập nhật đề thi thành công!",
+    "GET_EXAM_SUCCESS": "Đã tìm thấy đề thi!",
+    "EXAM_NAME_INVALID": "Tên đề thi không được để trống!",
+    "DELETE_EXAM_SUCCESS": "Xóa đề thành công!"
+  },
+  "USER": {
+    "ACCOUNT_NOT_ACTIVE": "Tài khoản chưa được kích hoạt!",
+    "ACCOUNT_BLOCKED": "Tài khoản đã bị khóa!",
+    "LOGIN_SUCCESS": "Đăng nhập thành công!",
+    "REGISTER_SUCCESS": "Đăng ký thành công!",
+    "GET_ALL_USER_SUCCESS": "Đã lấy danh sách người dùng!",
+    "UPDATE_USER_SUCCESS": "Cập nhật người dùng thành công!",
+    "UPDATE_PASSWORD_SUCCESS": "Cập nhật mật khẩu thành công!",
+    "UPDATE_AVATAR_SUCCESS": "Cập nhật Avatar thành công!",
+    "SEND_EMAIL_SUCCESS": "Đã gửi Email thành công!",
+    "SEND_EMAIL_FAILED": "Gửi Email thất bại. Vui lòng thử lại sau!",
+    "PASSWORD_NOT_MATCH": "Mật khẩu không trùng khớp!",
+    "UPDATE_PROFILE_SUCCESS": "Cập nhật Profile thành công!",
+    "EMAIL_PASS_INVALID": "Email hoặc mật khẩu không hợp lệ!",
+    "EMAIL_NOT_REGISTERED": "Tài khoản này chưa được đăng ký!",
+    "CAPTCHA_INCORRECT": "CapCha không đúng, Vui lòng thử lại!",
+    "CONFIRM_OTP_SUCCESS": "Xác nhận OTP thành công!",
+    "OTP_EXPIRED": "OTP đã hết hạn!",
+    "NOT_FOUNT_USER": "Không tìm thấy người dùng",
+    "NOT_SUPPORTED": "Không hỗ trợ!",
+    "EMAIL_EXISTED": "Email này đã đăng ký tài khoản rồi!",
+    "EMAIL_OR_PASSWORD_INCORRECT": "Email hoặc mật khẩu không đúng!"
+  },
+  "BLOG": {
+    "CREATE_BLOG_SUCCESS" : "Tạo bài viết thành công",
+    "BLOG_NOT_FOUND" : "Bài viết không tìm thấy",
+    "UPDATE_BLOG_SUCCESS" : "Cập nhật bài viết thành công",
+    "DELETE_BLOG_SUCCESS" : "Xóa bài viết thành công"
+  },
+  "CMT": {
+    "USER_NOT_LOGIN": "Bạn chưa đăng nhập!",
+    "CREATE_COMMENT_SUCCESS": "Bình luận thành công!"
+  },
+  "TRANSCRIPT": {
+    "FIREBASE_CONFIG_NOT_FOUND": "Không tìm thấy cấu hình Firebase!",
+    "GET_TRANSCRIPT_IN_PROGRESS": "Đang xử lý!",
+    "TRANSCRIPT_SUCCESS": "Lấy Transcipt thành công!",
+    "GET_REV_AI_JOB_SUCCESS": "Lấy Rev-ai thành công!",
+    "GET_TRANSCRIPT_HISTORY_SUCCESS": "Lấy lịch sử transcript thành công!",
+    "TRANSCRIPT_NOT_FOUND": "Không tìm thấy bản transcript!",
+    "TRANSLATE_SUCCESS": "Dịch thành công!",
+    "FILE_NOT_PRESENT": "Không có tệp!",
+    "FILE_NOT_SUPPORT": "File không được hỗ trợ!"
+  },
+  "SCORE": {
+    "INIT_LIST_SCORE_SUCCESS": "Khởi tạo danh sách điểm thành công!",
+    "GET_LIST_SCORE_SUCCESS": "Lấy danh sách điểm thành công!",
+    "CALCULATE_SCORE_SUCCESS": "Tính điểm thành công!",
+    "UPDATE_SCORE_SUCCESS": "Cập nhật điểm thành công!",
+    "UPDATE_ALL_SCORE_SUCCESS": "Cập nhật tất cả điểm thành công!",
+    "FILE_IS_NULL": "Tệp bị trống!",
+    "IMPORT_FILE_SCORE_SUCCESS": "Nhập tệp điểm thành công!"
+  },
+  "LOGIN": "Đăng nhập",
+  "UPDATE_PASSWORD": "Thay đổi mật khẩu",
+  "LOGIN_WITH_GOOGLE_FB": "Đăng nhập bằng Google hoặc Facebook",
+  "FORGOT_PASSWORD": "Quên mật khẩu",
+  "UPDATE_AVATAR": "Cập nhật ảnh đại diện",
+  "UPDATE_PROFILE": "Cập nhật trang cá nhân",
+  "RESET_PASSWORD": "Đặt lại mật khẩu",
+  "add": "Add",
+  "edit": "Edit",
+  "STANDARD_USER": "Thành viên thân thiết",
+  "VIP_USER": "Thành viên vip"
+}
+
+
